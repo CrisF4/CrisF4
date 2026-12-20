@@ -9,7 +9,8 @@
 <a href="https://instagram.com/abdo.achhoubi" target="_blank">
 <img src=https://img.shields.io/badge/instagram-%ff5851db.svg?color=C13584&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
 <a/>
-  
+
+<br>
 <br>
 I'm a Computer Science student passionate about Network Technologies, Cloud, Computer Vision, Machine Learning and 2D/3D graphics.
 Currently working on ML and AI projects and looking for applications on real-world problematics.
