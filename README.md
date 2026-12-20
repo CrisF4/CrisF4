@@ -32,7 +32,7 @@ Currently working on ML and AI projects and looking for applications on real-wor
 <h2> GitHub Statistics </h2>
 
 ![Cristian's github stats](https://github-readme-stats.vercel.app/api?username=CrisF4&show_icons=true&theme=tokyonight)
-![Cristian GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CrisF4&theme=tokyonight) |
+![Cristian GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CrisF4&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CrisF4&theme=tokyonight)
 
 
